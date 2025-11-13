@@ -1,0 +1,23 @@
+{
+  "appTitle": "Тестовий магазин",
+  "catalogTitle": "Каталог",
+  "searchHint": "Пошук",
+  "openBrowser": "Відкрити браузер",
+  "cartTitle": "Кошик",
+  "favoritesTitle": "Вибране",
+  "settingsTitle": "Налаштування",
+  "productDetailsTitle": "Деталі товару",
+  "toFavorites": "В обране",
+  "addedToCart": "Додано до кошика",
+  "toCart": "До кошика",
+  "searchFavoritesHint": "Пошук у вибраному",
+  "favoritesEmpty": "Поки порожньо",
+  "cartEmpty": "Кошик порожній",
+  "total": "Всього: {amount}",
+  "browserTitle": "Google",
+  "retry": "Спробувати знову",
+  "themeSystem": "Системна тема",
+  "themeLight": "Світла тема",
+  "themeDark": "Темна тема"
+}
+

@@ -1,0 +1,23 @@
+{
+  "appTitle": "Test Shop",
+  "catalogTitle": "Catalog",
+  "searchHint": "Search",
+  "openBrowser": "Open browser",
+  "cartTitle": "Cart",
+  "favoritesTitle": "Favorites",
+  "settingsTitle": "Settings",
+  "productDetailsTitle": "Product Details",
+  "toFavorites": "To favorites",
+  "addedToCart": "Added to cart",
+  "toCart": "To cart",
+  "searchFavoritesHint": "Search favorites",
+  "favoritesEmpty": "Empty for now",
+  "cartEmpty": "Cart is empty",
+  "total": "Total: {amount}",
+  "browserTitle": "Google",
+  "retry": "Try again",
+  "themeSystem": "System Theme",
+  "themeLight": "Light Theme",
+  "themeDark": "Dark Theme"
+}
+

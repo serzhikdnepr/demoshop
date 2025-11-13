@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#2196F3" rx="80"/>
+
+  <!-- Shopping Cart -->
+  <g transform="translate(256, 256)">
+    <!-- Cart body -->
+    <path d="M -80 -60 L -60 20 L 60 20 L 80 -60 Z" fill="white" stroke="white" stroke-width="8" stroke-linejoin="round"/>
+
+    <!-- Cart handle -->
+    <path d="M -100 -80 L -80 -60" fill="none" stroke="white" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Cart wheels -->
+    <circle cx="-40" cy="50" r="18" fill="white"/>
+    <circle cx="40" cy="50" r="18" fill="white"/>
+
+    <!-- Product icon in cart -->
+    <rect x="-30" y="-30" width="60" height="40" fill="#64B5F6" rx="8"/>
+  </g>
+</svg>
+

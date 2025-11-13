@@ -1,0 +1,46 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+
+# IntelliJ/Android Studio
+*.iml
+.idea/
+
+# VS Code
+.vscode/
+
+# Android
+**/android/.gradle/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/GeneratedPluginRegistrant.kt
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/**/captures/
+**/android/**/outputs/
+**/android/**/build/
+**/android/**/intermediates/
+
+# iOS/macOS
+**/ios/Flutter/Flutter.podspec
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/build/
+
+# Web
+web/.dart_tool/
+
+# Generated localization
+lib/l10n/intl_*.arb.json
+
+# Misc
+pubspec.lock
+# If you want to commit lockfile for apps, comment the line above
+
