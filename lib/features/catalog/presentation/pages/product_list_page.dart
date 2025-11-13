@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:intl/intl.dart';
 import 'package:test_shop/app/di/injector.dart';
 import 'package:test_shop/features/catalog/presentation/cubit/product_list_cubit.dart';
 import 'package:test_shop/features/catalog/presentation/cubit/product_list_state.dart';
@@ -14,12 +13,7 @@ class ProductListPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final currency = NumberFormat.simpleCurrency(
-      locale: Localizations.localeOf(context).toString(),
-      name: 'UAH',
-      decimalDigits: 2,
-    );
-    return Scaffold(
+      return Scaffold(
       appBar: AppBar(
         title: Text(S.of(context).catalogTitle),
         actions: [
